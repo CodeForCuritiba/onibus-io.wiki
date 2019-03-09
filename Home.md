@@ -13,6 +13,7 @@ Dados do 156 demonstram a enorme demanda por informações:
 
 ----------
 [Transporte Coletivo de Curitiba](http://www.curitiba.pr.gov.br/dadosabertos/consulta/?grupo=8)
+[Dados](http://dadosabertos.c3sl.ufpr.br/curitibaurbs/?C=M;O=D)
 
 [KPublicTransport](https://api.kde.org/kdepim/kpublictransport/html/index.html)
 A library for access realtime public transport data and for performing public transport journey queries.
