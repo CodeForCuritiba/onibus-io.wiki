@@ -6,7 +6,8 @@ Qual ônibus passa aqui? Que horas ele passa? Para onde vai? Quem precisa de ôn
 ***
 ## Lista de Referências
 [Transporte Coletivo de Curitiba](http://www.curitiba.pr.gov.br/dadosabertos/consulta/?grupo=8)
-[Dados](http://dadosabertos.c3sl.ufpr.br/curitibaurbs/?C=M;O=D)
+
+[Transporte Coletivo de Curitiba: Dados](http://dadosabertos.c3sl.ufpr.br/curitibaurbs/?C=M;O=D)
 
 [KPublicTransport](https://api.kde.org/kdepim/kpublictransport/html/index.html)
 A library for access realtime public transport data and for performing public transport journey queries.
