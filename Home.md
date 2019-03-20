@@ -18,6 +18,8 @@ A library for access realtime public transport data and for performing public tr
 [URBS ItiBus](https://www.urbs.curitiba.pr.gov.br/mobile/itibus)
 Apresenta inclusive a localização em tempo real
 
+[DEV](https://www.urbs.curitiba.pr.gov.br/PORTAL/lab/itibus_alt/)
+
 [URBS - Boletim do Transporte](https://www.urbs.curitiba.pr.gov.br/mobile/boletim)
 
 [Informações sobre itinerário disponíveis em PDF](http://www.urbs.curitiba.pr.gov.br/pdf/transporte/itinerarios/Descritivo_de_Itinerarios_Linhas_Urbanas-Curitiba.pdf)
